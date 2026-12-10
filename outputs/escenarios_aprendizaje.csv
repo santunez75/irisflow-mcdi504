@@ -1,0 +1,5 @@
+escenario,aprendizaje,tarea
+Objetivo = Species (IrisFlow),Supervisado,Clasificación multiclase
+Objetivo = Petal.Length,Supervisado,Regresión
+Sin etiqueta (Species oculta),No supervisado,Agrupamiento / reducción de dimensión
+Agente que decide y recibe recompensa,Por refuerzo,Política de decisión secuencial

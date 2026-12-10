@@ -1,0 +1,9 @@
+código,decisión,justificación,notebook,apartado informe
+D1,Caso IrisFlow con el dataset Iris de scikit-learn,Fuente indicada por el apunte; etiquetas verificadas por experto,§4.1,"II, III"
+D2,Adoptar load_iris() (= bezdekIris.data) y no iris.data,iris.data tiene errores en las filas 35 y 38,§4.1,VIII
+D3,Conservar el par duplicado 102/143,Coincidencia plausible por redondeo; mantiene balance 50/50,§5,VIII
+D4,Conservar los atípicos IQR,Valores biológicamente plausibles; no son errores,§5,V
+D5,Codificar Species 1-3 solo para correlación y complementar con η²,Species es nominal; η² no depende del orden,§7,"IV, V"
+D6,MinMax exploratorio; en F2 ajustarlo solo con entrenamiento,Evita fuga de información hacia el conjunto de prueba,§7,"V, IX"
+D7,Semilla única SEED = 42 y versiones registradas,Reproducibilidad entre integrantes y fases,§4,VIII
+D8,Aprendizaje supervisado de clasificación multiclase; partición 80/20 estratificada solo diseñada,Existe etiqueta categórica con 3 clases; la F1 no modela,§8,"IV, VII"

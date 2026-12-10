@@ -1,0 +1,5 @@
+variable,Global,setosa,versicolor,virginica
+Petal.Length,0,4,1,0
+Petal.Width,0,2,0,0
+Sepal.Length,0,0,0,1
+Sepal.Width,4,2,0,3
