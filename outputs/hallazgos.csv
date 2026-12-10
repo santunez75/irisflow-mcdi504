@@ -1,0 +1,7 @@
+código,hallazgo,etapa KDD
+H1,"Base completa: 150 filas, 0 faltantes, 3 clases de 50; 1 par duplicado conservado.",Selección y preprocesamiento
+H2,load_iris() = bezdekIris.data; iris.data difiere en las filas 35 y 38.,Selección
+H3,"Las variables del pétalo separan mejor las especies: η² = 0.941 (largo) y 0.929 (ancho), frente a 0.401 en Sepal.Width.",Transformación
+H4,Setosa queda separada por Petal.Length (máx. setosa = 1.9 cm < mín. resto = 3.0 cm); versicolor y virginica se solapan.,Exploración
+H5,"Redundancia: r(Petal.Length, Petal.Width) = 0.963; r(Sepal.Length, Sepal.Width) no es significativo (p = 0.152).",Transformación
+H6,Dos componentes principales explican 95.9% de la varianza normalizada.,Transformación
