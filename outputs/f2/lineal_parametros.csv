@@ -1,0 +1,8 @@
+,valor
+intercepto (b0),-0.3617614027168783
+pendiente (b1),0.4155865789699942
+IC 95 % pendiente (inf.),0.39459526999227257
+IC 95 % pendiente (sup.),0.43657788794771557
+error estándar pendiente,0.01060021367538133
+p-valor pendiente,1.62827558533804e-69
+R² entrenamiento,0.9287039435676315

@@ -1,0 +1,10 @@
+,valor
+capas ocultas,"(16,)"
+activación,relu
+optimizador,lbfgs
+alpha (L2),0.1
+max_iter,5000
+iteraciones usadas,227
+parámetros entrenables,81
+escalado,StandardScaler (en Pipeline)
+random_state,42

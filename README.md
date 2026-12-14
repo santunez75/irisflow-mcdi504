@@ -19,10 +19,12 @@ irisflow-mcdi504/
 ├── README.md
 ├── requirements.txt
 ├── data/raw/                  iris.data, bezdekIris.data, iris.names (UCI)
-├── notebooks/F1_Definicion.ipynb
-├── figures/                   fig01_kdd.png … fig07_pca.png
-├── outputs/                   tablas CSV exportadas por el notebook
-└── docs/MCDI504_S1_1_GRUPO4.pdf
+├── notebooks/
+│   ├── F1_Definicion.ipynb    Fase 1: definición y exploración
+│   └── F2_Regresion.ipynb     Fase 2: modelos de regresión
+├── figures/                   Fase 1 (raíz) y Fase 2 (f2/)
+├── outputs/                   Fase 1 (raíz) y Fase 2 (f2/)
+└── docs/                      MCDI504_S1_1_GRUPO4.pdf, MCDI504_F2_GRUPO4.pdf
 ```
 
 ## Cómo ejecutar
@@ -31,6 +33,7 @@ irisflow-mcdi504/
 pip install -r requirements.txt
 cd notebooks
 jupyter nbconvert --to notebook --execute --inplace F1_Definicion.ipynb
+jupyter nbconvert --to notebook --execute --inplace F2_Regresion.ipynb
 ```
 
 El notebook regenera todo `figures/` y `outputs/`. Semilla única: `SEED = 42`.
@@ -59,6 +62,20 @@ El notebook regenera todo `figures/` y `outputs/`. Semilla única: `SEED = 42`.
 | D6 | MinMax exploratorio; en F2 se ajusta solo con entrenamiento dentro de un `Pipeline`. |
 | D7 | `SEED = 42` y versiones registradas. |
 | D8 | Clasificación supervisada multiclase; partición 80/20 estratificada solo diseñada. |
+
+## Fase 2: modelos de regresión
+
+Objetivo continuo: estimar `Petal.Width` (cm) a partir de `Petal.Length`, `Sepal.Length` y `Sepal.Width`.
+Partición 80/20 estratificada (SEED = 42), hiperparámetros por validación cruzada solo en entrenamiento.
+
+| Modelo | Predictores | RMSE prueba (cm) | R² prueba |
+|---|---|---|---|
+| Línea base (media) | — | 0,761 | −0,001 |
+| Regresión lineal simple | Petal.Length | 0,214 | 0,921 |
+| Árbol de decisión (max_depth = 4, min_samples_leaf = 10) | 3 medidas | 0,195 | 0,934 |
+| **Red neuronal MLP (16 neuronas, alpha = 0,1)** | 3 medidas | **0,184** | **0,941** |
+
+Decisiones R1-R10 en `outputs/f2/bitacora_f2.csv`.
 
 ## Fuente de datos
 

@@ -1,0 +1,11 @@
+código,decisión,justificación,notebook
+R1,Objetivo continuo: Petal.Width,"Medida más difícil de registrar y más informativa de la especie (F1: CV 63,6 %, η² = 0,929)",§1
+R2,SimpleImputer(mediana) dentro de cada Pipeline,"No hay faltantes, pero queda la regla para datos futuros; robusta a atípicos (D4)",§3
+R3,"Predictores: Petal.Length (simple); 3 medidas (árbol, red); sin Species",Mayor r con el objetivo; VIF < 10; Species sería circular,§3
+R4,"Partición 80/20 estratificada por especie, SEED = 42",Diseñada en la Fase 1 (D8); mantiene 40/10 por especie,§3
+R5,Hiperparámetros por GridSearchCV (5 pliegues) solo en entrenamiento,La prueba se usa una sola vez; evita sesgo optimista,§3.1
+R6,"StandardScaler solo para la red, dentro del Pipeline",La red es sensible a la escala; el árbol y la recta no lo necesitan,§6
+R7,Árbol: max_depth y min_samples_leaf por grilla,Controlan el sobreajuste; se registran los parámetros finales,§5
+R8,"Red: lbfgs, ReLU, grilla de capas y alpha",lbfgs converge mejor en conjuntos pequeños; alpha regulariza,§6
+R9,Línea base DummyRegressor(media),Referencia para interpretar R² y RMSE,§7
+R10,Comparación con prueba + CV repetida (5 × 10) + Wilcoxon,30 flores de prueba son pocas para decidir solo con ellas,§7

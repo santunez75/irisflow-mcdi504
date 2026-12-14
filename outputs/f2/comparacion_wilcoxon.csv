@@ -1,0 +1,4 @@
+comparación,diferencia media de RMSE (cm),pliegues en que gana el primero,p-valor Wilcoxon
+Red neuronal (MLP) vs Lineal simple,-0.01991901147563259,42,3.348859145546612e-08
+Red neuronal (MLP) vs Árbol de decisión,-0.032314806887522245,41,1.6198182883897516e-07
+Lineal simple vs Árbol de decisión,-0.012395795411889652,29,0.16588679879439283
