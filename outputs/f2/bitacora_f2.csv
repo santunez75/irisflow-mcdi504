@@ -9,3 +9,5 @@ R7,Árbol: max_depth y min_samples_leaf por grilla,Controlan el sobreajuste; se 
 R8,"Red: lbfgs, ReLU, grilla de capas y alpha",lbfgs converge mejor en conjuntos pequeños; alpha regulariza,§6
 R9,Línea base DummyRegressor(media),Referencia para interpretar R² y RMSE,§7
 R10,Comparación con prueba + CV repetida (5 × 10) + Wilcoxon,30 flores de prueba son pocas para decidir solo con ellas,§7
+R11,Regresión lineal múltiple como contraste,Separa el efecto de usar más variables del efecto de la no linealidad,§4.1
+R12,Contraste con la configuración del código docente,Verifica que ajustar los hiperparámetros al tamaño de esta base era necesario,§7.1
