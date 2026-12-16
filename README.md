@@ -1,6 +1,6 @@
 # IrisFlow — MCDI504 Machine Learning I
 
-Avance del proyecto ABP, **Fase 1: definición y orientación de la situación** y **Fase 2: implementación de modelos de regresión supervisada** (Grupo 4).
+Avance del proyecto ABP, **Fase 1: definición y orientación de la situación** y **Fase 2: búsqueda y recopilación de información (modelos de regresión supervisada)** (Grupo 4).
 Universidad Andrés Bello · Magíster en Ciencia de Datos e Inteligencia Artificial · diciembre de 2026.
 
 ## Problema
@@ -83,7 +83,7 @@ La red tiene el mejor desempeño; su ventaja frente a la regresión múltiple no
 
 | Apartado del informe | Notebook | Evidencia |
 |---|---|---|
-| III Datos y preprocesamiento | §3 | `outputs/f2/seleccion_variables.csv`, `faltantes.csv`, `dimensiones.csv` |
+| III Datos y preprocesamiento | §3 | `outputs/f2/eda_descriptivos.csv`, `seleccion_variables.csv`, `faltantes.csv`, `dimensiones.csv`, `figures/f2/f2_fig06_eda.png` |
 | IV Regresión lineal | §4 | `outputs/f2/lineal_parametros.csv`, `figures/f2/f2_fig01_lineal.png` |
 | V Árbol de decisión | §5 | `outputs/f2/arbol_parametros.csv`, `figures/f2/f2_fig02_arbol.png` |
 | VI Red neuronal | §6 | `outputs/f2/mlp_parametros.csv` |
